@@ -11,3 +11,4 @@ Welcome to the OpenMP-101 wiki!
 2. 查看每个物理CPU中core的个数(即核数)：`cat /proc/cpuinfo| grep "cpu cores"| uniq`
 3. 查看逻辑CPU的个数：`cat /proc/cpuinfo| grep "processor"| wc -l`
 4. 查看CPU信息（型号）：`cat /proc/cpuinfo | grep name | cut -f2 -d: | uniq -c`
+5. 查看内存信息：`cat /proc/meminfo`
